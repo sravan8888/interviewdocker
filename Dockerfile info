@@ -1,0 +1,19 @@
+Let's Start with the instructions:
+FROM : FROM defines the base image for your Docker image. 
+       Every Dockerfile must start with FROM (except in very advanced cases with scratch).
+       It tells Docker:
+       👉 “Start building my image using this image as the foundation.”
+      Think of it like choosing the foundation of a building before adding floors.
+
+      Syntax
+FROM <image>[:<tag>]
+image → Name of the base image (e.g., ubuntu, python, nginx).
+tag (optional) → Version of the image (e.g., ubuntu:20.04, python:3.9).
+If not specified, Docker uses latest by default.
+Examples:
+ 1. Use Ubuntu as base
+ FROM ubuntu:20.04
+ Start with Ubuntu 20.04 image.
+ Good for general Linux apps.
+
+ 
